@@ -1,3 +1,6 @@
-# Mostly Functional privacy policy
+# Mostly Functional web pages
 
-The web page for the Mostly Functional app's privacy policy. Edit `index.html` to change it.
+- `index.html`: the privacy policy
+- `support/index.html`: the support page
+
+Changes pushed to `main` go live within a few minutes.
